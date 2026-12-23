@@ -194,28 +194,6 @@
   },
   "selectedYankedVersions": {},
   "moduleExtensions": {
-    "//lilypond:extensions.bzl%lilypond": {
-      "general": {
-        "bzlTransitiveDigest": "bdADFVfpK+ld5kBTnElLVL86hL5hZGsV2Z3nIt3OY2E=",
-        "usagesDigest": "radtBk26PIvtewW0LjJ9YHUqSn7H7mr4DcCx7KuBYGw=",
-        "recordedInputs": [
-          "REPO_MAPPING:,bazel_tools bazel_tools"
-        ],
-        "generatedRepoSpecs": {
-          "lilypond": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
-            "attributes": {
-              "urls": [
-                "https://gitlab.com/lilypond/lilypond/-/releases/v2.26.0/downloads/lilypond-2.26.0-linux-x86_64.tar.gz"
-              ],
-              "integrity": "sha256-zYoJep9SyyufTnkUd0eG8gP0/GH80pmvy7Y8I/pcayQ=",
-              "strip_prefix": "lilypond-2.26.0",
-              "build_file": "@@//lilypond/private:lilypond.BUILD.bazel"
-            }
-          }
-        }
-      }
-    },
     "@@rules_kotlin+//src/main/starlark/core/repositories:bzlmod_setup.bzl%rules_kotlin_extensions": {
       "general": {
         "bzlTransitiveDigest": "WDuVCwqV73DvcHB5Of+02lhUZgPxr9MqtpvMRyUi0eQ=",
