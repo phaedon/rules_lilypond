@@ -45,7 +45,7 @@ lilypond_library = rule(
         "srcs": attr.label_list(
             doc = "LilyPond files.",
             allow_empty = True,
-            allow_files = [".ly"],
+            allow_files = [".ly", ".ily"],
         ),
         "music_var": attr.string(
             doc = "Name of the variable that contains the music. Use if this " +
