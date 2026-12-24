@@ -8,7 +8,7 @@ def _lilypond_impl(ctx):
     urls = ["https://gitlab.com/lilypond/lilypond/-/releases/v{version}/downloads/lilypond-{version}-linux-x86_64.tar.gz".format(version = LILYPOND_VERSION)],
     integrity = "sha256-zYoJep9SyyufTnkUd0eG8gP0/GH80pmvy7Y8I/pcayQ=",
     strip_prefix = "lilypond-{}".format(LILYPOND_VERSION),
-    build_file = "lilypond.BUILD.bazel",
+    build_file = Label("//lilypond/private:lilypond.BUILD.bazel"),
   )
 
 

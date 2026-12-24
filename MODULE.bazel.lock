@@ -196,7 +196,7 @@
   "moduleExtensions": {
     "//lilypond:extensions.bzl%lilypond": {
       "general": {
-        "bzlTransitiveDigest": "usKM15Mtu8r5qcbRMCN9YPv8WT2pEGLbCLkmQxrnRdw=",
+        "bzlTransitiveDigest": "bdADFVfpK+ld5kBTnElLVL86hL5hZGsV2Z3nIt3OY2E=",
         "usagesDigest": "radtBk26PIvtewW0LjJ9YHUqSn7H7mr4DcCx7KuBYGw=",
         "recordedInputs": [
           "REPO_MAPPING:,bazel_tools bazel_tools"
@@ -210,7 +210,7 @@
               ],
               "integrity": "sha256-zYoJep9SyyufTnkUd0eG8gP0/GH80pmvy7Y8I/pcayQ=",
               "strip_prefix": "lilypond-2.26.0",
-              "build_file": "@@//lilypond:lilypond.BUILD.bazel"
+              "build_file": "@@//lilypond/private:lilypond.BUILD.bazel"
             }
           }
         }
