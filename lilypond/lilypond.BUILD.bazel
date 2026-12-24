@@ -2,8 +2,9 @@ load("@rules_shell//shell:sh_binary.bzl", "sh_binary")
 
 sh_binary(
     name = "lilypond",
-    srcs = ["bin/lilypond"],
+    srcs = ["@rules_lilypond//lilypond/private:lilypond_wrapper.sh"],
     data = [":files"],
+    use_bash_launcher = True,
     visibility = ["@rules_lilypond//:__subpackages__"],
 )
 

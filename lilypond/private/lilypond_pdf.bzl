@@ -22,7 +22,6 @@ def _generate_pdf(ctx, name, src, deps):
     args.add(src)
 
     env = {
-        "RULES_LILYPOND_BINARY": ctx.executable._lilypond.path,
         # Prevents `fontconfig` complaining about unwritable cache dir.
         "HOME": "/tmp",
     }
@@ -40,8 +39,7 @@ def _generate_pdf(ctx, name, src, deps):
             inputs,
             transitive = deps,
         ),
-        executable = ctx.executable._lilypond_wrapper,
-        tools = [ctx.executable._lilypond],
+        executable = ctx.executable._lilypond,
         arguments = [args],
         env = env,
         mnemonic = "LilyPondPDF",
@@ -110,11 +108,6 @@ incrementality and is preferred.
             cfg = "exec",
             executable = True,
             default = "@lilypond",
-        ),
-        "_lilypond_wrapper": attr.label(
-            cfg = "exec",
-            executable = True,
-            default = "@rules_lilypond//lilypond/private:lilypond_wrapper",
         ),
     },
 )

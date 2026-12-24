@@ -17,4 +17,4 @@ if [[ -n "${RULES_LILYPOND_STABLE_STATUS:-}" ]]; then
     done < "${RULES_LILYPOND_STABLE_STATUS}"
 fi
 
-exec "${RULES_LILYPOND_BINARY}" "$@"
+exec "$(rlocation lilypond/bin/lilypond)" "$@"
