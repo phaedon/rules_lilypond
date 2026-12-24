@@ -197,7 +197,7 @@
     "//lilypond:extensions.bzl%lilypond": {
       "general": {
         "bzlTransitiveDigest": "usKM15Mtu8r5qcbRMCN9YPv8WT2pEGLbCLkmQxrnRdw=",
-        "usagesDigest": "f0qTbqqbCh7BFW1GVQIVpwpbjd4/yGnATMpxZUS2uK4=",
+        "usagesDigest": "radtBk26PIvtewW0LjJ9YHUqSn7H7mr4DcCx7KuBYGw=",
         "recordedInputs": [
           "REPO_MAPPING:,bazel_tools bazel_tools"
         ],
